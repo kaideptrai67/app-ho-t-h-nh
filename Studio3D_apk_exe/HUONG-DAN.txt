@@ -1,0 +1,7 @@
+XUẤT APK VÀ EXE (miễn phí, không cần cài gì)
+1. Tạo tài khoản github.com, bấm New repository.
+2. Giải nén file zip, tải TOÀN BỘ nội dung lên repo (kể cả thư mục .github).
+   Nếu không thấy thư mục .github: bật "hiện file ẩn" trên máy.
+3. Mở tab Actions > Build APK va EXE > Run workflow.
+4. Đợi chạy xong, mở lần chạy đó, tải Studio3D-apk và Studio3D-exe ở mục Artifacts.
+APK là bản debug: cài trực tiếp được, chưa đăng được lên CH Play.

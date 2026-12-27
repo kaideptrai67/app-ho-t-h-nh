@@ -1,0 +1,5 @@
+{"name":"studio3d","version":"1.0.0","main":"main.js","description":"Studio 3D","author":"studio3d",
+"scripts":{"prepare-web":"node prepare.js","exe":"electron-builder --win portable --publish never"},
+"dependencies":{"@capacitor/core":"^6","@capacitor/android":"^6","@capacitor/filesystem":"^6","@capacitor/share":"^6"},
+"devDependencies":{"@capacitor/cli":"^6","electron":"^33","electron-builder":"^25"},
+"build":{"appId":"vn.studio3d.app","productName":"Studio3D","files":["main.js","www/**"]}}
