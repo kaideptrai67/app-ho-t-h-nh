@@ -130,6 +130,24 @@ body.dt #tlbar{overflow-x:auto;flex-wrap:nowrap}
 body.dt .float{max-width:calc(100% - 16px)}
 #bSide{display:none}body.dt #bSide{display:block;position:absolute;left:8px;bottom:8px;z-index:6}
 @media (orientation:landscape){body.dt #tlc{height:70px!important}}
+/* menu gọn cho điện thoại */
+body.dt{font-size:11px}
+body.dt button,body.dt select{min-height:28px;padding:3px 7px;font-size:11px}
+body.dt input{font-size:11px}
+body.dt #top{min-height:34px;gap:3px;padding:2px 6px;padding-top:calc(2px + env(safe-area-inset-top,0px))}
+body.dt .mbar{gap:0}
+body.dt .mtitle{padding:3px 6px}body.dt .mtitle::after{display:none}
+body.dt .mdrop{left:6px;right:auto;top:calc(36px + env(safe-area-inset-top,0px));width:max-content;min-width:170px;max-width:min(240px,calc(100vw - 12px));max-height:55dvh;padding:3px}
+body.dt .mitem{padding:6px 9px;font-size:12px;white-space:normal;line-height:1.25}
+body.dt .mdrop hr{margin:2px 4px}
+body.dt #tools{padding:3px;gap:3px}
+body.dt #tools button{min-height:30px;padding:3px 7px}
+body.dt #tools h4{font-size:9px}
+body.dt #vbtn{top:4px;right:4px;gap:2px}body.dt #vbtn button{min-height:24px;padding:2px 6px;font-size:10px}
+body.dt #stats{display:none}
+body.dt #side{width:min(230px,75%)}
+body.dt .float{font-size:11px;max-height:60%;overflow:auto}
+@media (orientation:landscape){body.dt .mdrop{max-width:min(420px,70vw);width:420px;max-height:70dvh}body.dt .mnu.open .mdrop{display:grid;grid-template-columns:1fr 1fr;align-content:start}body.dt .mdrop hr{grid-column:1/-1}}
 </style>
 </head>
 <body>
