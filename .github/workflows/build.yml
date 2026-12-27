@@ -1,5 +1,8 @@
 name: Build APK va EXE
 on: [push, workflow_dispatch]
+defaults:
+  run:
+    working-directory: Studio3D_apk_exe
 jobs:
   exe:
     runs-on: windows-latest
@@ -11,7 +14,7 @@ jobs:
       - run: npm run prepare-web
       - run: npm run exe
       - uses: actions/upload-artifact@v4
-        with: {name: Studio3D-exe, path: dist/*.exe}
+        with: {name: Studio3D-exe, path: Studio3D_apk_exe/dist/*.exe}
   apk:
     runs-on: ubuntu-latest
     steps:
@@ -26,4 +29,4 @@ jobs:
       - run: npx cap sync android
       - run: cd android && chmod +x gradlew && ./gradlew assembleDebug
       - uses: actions/upload-artifact@v4
-        with: {name: Studio3D-apk, path: android/app/build/outputs/apk/debug/*.apk}
+        with: {name: Studio3D-apk, path: Studio3D_apk_exe/android/app/build/outputs/apk/debug/*.apk}
